@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+     <title>Document</title>
+</head>
+<body>
+    <h1 className="text-center text-red-500">Students</h1>
+    <form className="flex flex-cols" action="/register" method="post">
+        <label for="">Name
+           <input type="text" placeholder="Name" name="name">
+        </label>
+
+          <label for="">Email
+           <input type="email" placeholder="Email" name="email">
+        </label>
+
+          <label for="">Password
+           <input type="password" placeholder="Password" name="password">
+        </label>
+        <button type="submit">Register</button>
+    </form>
+</body>
+</html>
